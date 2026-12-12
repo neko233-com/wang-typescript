@@ -1,0 +1,19 @@
+[package]
+name = "wang-language-api"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+wang-core = { path = "../../crates/wang-core" }
+serde_json = "1"
+
+[profile.release]
+lto = true
+opt-level = "s"
+strip = true

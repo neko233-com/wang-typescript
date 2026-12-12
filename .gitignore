@@ -1,0 +1,10 @@
+/target/
+/node_modules/
+/dist/
+*.wasm
+*.tgz
+*.log
+.env*
+*.key
+*.pem
+.DS_Store

@@ -1,0 +1,14 @@
+{
+  "name": "@neko233-com/wang",
+  "version": "1.0.0",
+  "description": "Wang language tools for browsers, Node.js and editor extensions",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:neko233-com/wang-typescript",
+  "exports": {
+    ".": { "types": "./dist/index.d.mts", "import": "./dist/index.mjs" },
+    "./wang.wasm": "./dist/wang.wasm"
+  },
+  "files": ["dist"],
+  "scripts": { "test": "node test.mjs" }
+}
